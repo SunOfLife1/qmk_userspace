@@ -12,10 +12,18 @@ const key_override_t comma_question_key_override = ko_make_basic(
     MOD_MASK_SHIFT, KC_COMMA,
     KC_QUESTION
 );
+const key_override_t th_comma_question_key_override = ko_make_basic(
+    MOD_MASK_SHIFT, TH(KC_COMMA),
+    KC_QUESTION
+);
 
 // S-. → ! (on all layers, temporarily)
 const key_override_t dot_exclamation_key_override = ko_make_basic(
     MOD_MASK_SHIFT, KC_DOT,
+    KC_EXCLAIM
+);
+const key_override_t th_dot_exclamation_key_override = ko_make_basic(
+    MOD_MASK_SHIFT, TH(KC_DOT),
     KC_EXCLAIM
 );
 
