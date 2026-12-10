@@ -36,7 +36,9 @@ const key_override_t fslash_bslash_key_override = ko_make_basic(
 
 const key_override_t *key_overrides[] = {
     &comma_question_key_override,
+    &th_comma_question_key_override,
     &dot_exclamation_key_override,
+    &th_dot_exclamation_key_override,
     &fslash_bslash_key_override
 };
 
