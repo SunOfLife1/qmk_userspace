@@ -3,6 +3,7 @@
 
 #include QMK_KEYBOARD_H
 
+#include "key_overrides.c"
 #include "layers.h"
 #include "keys.h"
 
