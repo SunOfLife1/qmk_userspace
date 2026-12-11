@@ -6,9 +6,9 @@
 #pragma once
 
 enum layers {
-    LAYER_NRTS = 0,
-    LAYER_QWERTY_HRM = 1,
-    LAYER_QWERTY = 2,
+    LAYER_QWERTY_HRM = 0,
+    LAYER_QWERTY = 1,
+    LAYER_NRTS = 2,
     LAYER_NAV = 3,
     LAYER_NUM = 4,
     LAYER_ADJ = 5,

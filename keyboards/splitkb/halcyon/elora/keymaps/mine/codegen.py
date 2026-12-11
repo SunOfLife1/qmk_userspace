@@ -25,9 +25,9 @@ class Modifiers(StrEnum):
 # Define layers
 class Layer(StrEnum):
     # Layers that can be set as default
-    NRTS = auto(),
     QWERTY_HRM = auto(),
     QWERTY = auto(),
+    NRTS = auto(),
 
     # Layers that cannot be set as default
     NAV = auto(),
