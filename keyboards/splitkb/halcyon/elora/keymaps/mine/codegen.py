@@ -115,7 +115,7 @@ def make_key_override_var(id, layers, mods, key0, key1):
 
     if not len(layers) == 0:
         ret += ", "
-        ret += " | ".join([f"(1 << {l.upper()})" for l in layers])
+        ret += " | ".join([f"(1 << LAYER_{l.upper()})" for l in layers])
 
     ret += "\n"
     ret += ");"
