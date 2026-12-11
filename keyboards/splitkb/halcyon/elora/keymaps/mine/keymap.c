@@ -23,7 +23,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┤                              ├──────┼──────┼──────┼──────┼──────┼──────┤
  * │ Esc  │ n N  │ r R  │ t T  │ s S  │ , ?  │                              │ . !  │ a A  │ e E  │ i I  │ h H  │ Ent  │
- * │      │ LGUI │ LAlt │ LSft │ LCtl │      │                              │      │ RCtl │ RSft │ RAlt │ RGUI │      │
+ * │      │ LAlt │ LSft │ LCtl │ LGUI │      │                              │      │ RGUI │ RCtl │ RSft │ RAlt │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┼──────┬──────┐  ┌──────┬──────┼──────┼──────┼──────┼──────┼──────┼──────┤
  * │ Bspc │ p P  │ l L  │ d D  │ c C  │ / \  │ Menu │      │  │      │ Menu │ ' "  │ u U  │ o O  │ y Y  │ b B  │ Del  │
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
@@ -39,8 +39,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       // Everything else
       TH(KC_TAB), TH(KC_V), TH(KC_W), TH(KC_G), TH(KC_M), TH(KC_Q),
           TH(KC_Z), TH(KC_X), TH(KC_J), TH(KC_K), TH(KC_F), TH(KC_TAB),
-      TH(KC_ESC), MT(MOD_LGUI, KC_N), MT(MOD_LALT, KC_R), MT(MOD_LSFT, KC_T), MT(MOD_LCTL, KC_S), TH(KC_COMM),
-          TH(KC_DOT), MT(MOD_RCTL, KC_A), MT(MOD_RSFT, KC_E), MT(MOD_RALT, KC_I), MT(MOD_RGUI, KC_H), TH(KC_ENT),
+      TH(KC_ESC), MT(MOD_LALT, KC_N), MT(MOD_LSFT, KC_R), MT(MOD_LCTL, KC_T), MT(MOD_LGUI, KC_S), TH(KC_COMM),
+          TH(KC_DOT), MT(MOD_RGUI, KC_A), MT(MOD_RCTL, KC_E), MT(MOD_RSFT, KC_I), MT(MOD_RALT, KC_H), TH(KC_ENT),
       TH(KC_BSPC), TH(KC_P), TH(KC_L), TH(KC_D), TH(KC_C), TH(KC_SLSH), TH(KC_MENU), KC_NO,
           KC_NO, TH(KC_MENU), TH(KC_QUOT), TH(KC_U), TH(KC_O), TH(KC_Y), TH(KC_B), TH(KC_DEL),
       // Thumb Row
@@ -59,7 +59,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┤                              ├──────┼──────┼──────┼──────┼──────┼──────┤
  * │ Esc  │ a A  │ s S  │ d D  │ f F  │ g G  │                              │ ; :  │ h H  │ j J  │ k K  │ l L  │ Ent  │
- * │      │ LGUI │ LAlt │ LSft │ LCtl │      │                              │      │ RCtl │ RSft │ RAlt │ RGUI │      │
+ * │      │ LAlt │ LSft │ LCtl │ LGUI │      │                              │      │ RGUI │ RCtl │ RSft │ RAlt │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┼──────┬──────┐  ┌──────┬──────┼──────┼──────┼──────┼──────┼──────┼──────┤
  * │ Bspc │ z Z  │ x X  │ c C  │ v V  │ b B  │ Menu │      │  │      │ Menu │ ' "  │ n N  │ m M  │ , ?  │ . !  │ Del  │
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
@@ -75,8 +75,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       // Everything else
       TH(KC_TAB), TH(KC_Q), TH(KC_W), TH(KC_E), TH(KC_R), TH(KC_T),
           TH(KC_P), TH(KC_Y), TH(KC_U), TH(KC_I), TH(KC_O), TH(KC_TAB),
-      TH(KC_ESC), MT(MOD_LGUI, KC_A), MT(MOD_LALT, KC_S), MT(MOD_LSFT, KC_D), MT(MOD_LCTL, KC_F), TH(KC_G),
-          TH(KC_SCLN), MT(MOD_RCTL, KC_H), MT(MOD_RSFT, KC_J), MT(MOD_RALT, KC_K), MT(MOD_RGUI, KC_L), TH(KC_ENT),
+      TH(KC_ESC), MT(MOD_LALT, KC_A), MT(MOD_LSFT, KC_S), MT(MOD_LCTL, KC_D), MT(MOD_LGUI, KC_F), TH(KC_G),
+          TH(KC_SCLN), MT(MOD_RGUI, KC_H), MT(MOD_RCTL, KC_J), MT(MOD_RSFT, KC_K), MT(MOD_RALT, KC_L), TH(KC_ENT),
       TH(KC_BSPC), TH(KC_Z), TH(KC_X), TH(KC_C), TH(KC_V), TH(KC_B), TH(KC_MENU), KC_NO,
           KC_NO, TH(KC_MENU), TH(KC_SLSH), TH(KC_N), TH(KC_M), TH(KC_COMM), TH(KC_DOT), TH(KC_DEL),
       // Thumb Row
@@ -124,7 +124,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │      │      │      │      │      │      │                              │      │ WBak │ WFwd │ WSch │ WHom │      │
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┤                              ├──────┼──────┼──────┼──────┼──────┼──────┤
- * │      │ LGUI │ LAlt │ LSft │ LCtl │      │                              │      │ Left │ Down │  Up  │ Rght │      │
+ * │      │ LAlt │ LSft │ LCtl │ LGUI │      │                              │      │ Left │ Down │  Up  │ Rght │      │
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┼──────┬──────┐  ┌──────┬──────┼──────┼──────┼──────┼──────┼──────┼──────┤
  * │      │      │      │      │      │      │      │      │  │      │      │      │ PgDn │ PgUp │ Home │ End  │      │
@@ -137,7 +137,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [LAYER_NAV] = LAYOUT(
       _______, _______, _______, _______, _______, _______,                                     _______, _______, _______, _______, _______, _______,
       _______, KC_NO  , KC_NO  , KC_NO  , KC_NO  , KC_NO  ,                                     KC_NO  , KC_WBAK, KC_WFWD, KC_WSCH, KC_WHOM, _______,
-      _______, KC_LGUI, KC_LALT, KC_LSFT, KC_LCTL, KC_NO  ,                                     KC_NO  , KC_LEFT, KC_DOWN, KC_UP  , KC_RGHT, _______,
+      _______, KC_LALT, KC_LSFT, KC_LCTL, KC_LGUI, KC_NO  ,                                     KC_NO  , KC_LEFT, KC_DOWN, KC_UP  , KC_RGHT, _______,
       _______, KC_NO  , KC_NO  , KC_NO  , KC_NO  , KC_NO  , _______, _______, _______, _______, KC_NO  , KC_PGDN, KC_PGUP, KC_HOME, KC_END , _______,
                                  _______, _______, _______, _______, _______, _______, _______, _______, _______, _______
     ),
