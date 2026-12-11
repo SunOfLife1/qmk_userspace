@@ -25,7 +25,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │ Esc  │ n N  │ r R  │ t T  │ s S  │ , ?  │                              │ . !  │ a A  │ e E  │ i I  │ h H  │ Ent  │
  * │      │ LAlt │ LSft │ LCtl │ LGUI │      │                              │      │ RGUI │ RCtl │ RSft │ RAlt │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┼──────┬──────┐  ┌──────┬──────┼──────┼──────┼──────┼──────┼──────┼──────┤
- * │ Bspc │ p P  │ l L  │ d D  │ c C  │ / \  │ Menu │      │  │      │ Menu │ ' "  │ u U  │ o O  │ y Y  │ b B  │ Del  │
+ * │ Bspc │ p P  │ l L  │ d D  │ c C  │ / \  │ App  │      │  │      │ App  │ ' "  │ u U  │ o O  │ y Y  │ b B  │ Del  │
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
  * └──────┴──────┴──────┼──────┼──────┼──────┼──────┼──────┤  ├──────┼──────┼──────┼──────┼──────┼──────┴──────┴──────┘
  *                      │      │CapsLk│Magic │SpcRpt│ Ent  │  │ Ent  │SpcRpt│Magic │CapsWd│      │
@@ -41,8 +41,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
           TH(KC_Z), TH(KC_X), TH(KC_J), TH(KC_K), TH(KC_F), TH(KC_TAB),
       TH(KC_ESC), MT(MOD_LALT, KC_N), MT(MOD_LSFT, KC_R), MT(MOD_LCTL, KC_T), MT(MOD_LGUI, KC_S), TH(KC_COMM),
           TH(KC_DOT), MT(MOD_RGUI, KC_A), MT(MOD_RCTL, KC_E), MT(MOD_RSFT, KC_I), MT(MOD_RALT, KC_H), TH(KC_ENT),
-      TH(KC_BSPC), TH(KC_P), TH(KC_L), TH(KC_D), TH(KC_C), TH(KC_SLSH), TH(KC_MENU), KC_NO,
-          KC_NO, TH(KC_MENU), TH(KC_QUOT), TH(KC_U), TH(KC_O), TH(KC_Y), TH(KC_B), TH(KC_DEL),
+      TH(KC_BSPC), TH(KC_P), TH(KC_L), TH(KC_D), TH(KC_C), TH(KC_SLSH), TH(KC_APP), KC_NO,
+          KC_NO, TH(KC_APP), TH(KC_QUOT), TH(KC_U), TH(KC_O), TH(KC_Y), TH(KC_B), TH(KC_DEL),
       // Thumb Row
       LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), LT(LAYER_NAV, KC_ENT),
           TH(KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
@@ -61,7 +61,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │ Esc  │ a A  │ s S  │ d D  │ f F  │ g G  │                              │ ; :  │ h H  │ j J  │ k K  │ l L  │ Ent  │
  * │      │ LAlt │ LSft │ LCtl │ LGUI │      │                              │      │ RGUI │ RCtl │ RSft │ RAlt │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┼──────┬──────┐  ┌──────┬──────┼──────┼──────┼──────┼──────┼──────┼──────┤
- * │ Bspc │ z Z  │ x X  │ c C  │ v V  │ b B  │ Menu │      │  │      │ Menu │ ' "  │ n N  │ m M  │ , ?  │ . !  │ Del  │
+ * │ Bspc │ z Z  │ x X  │ c C  │ v V  │ b B  │ App  │      │  │      │ App  │ ' "  │ n N  │ m M  │ , ?  │ . !  │ Del  │
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
  * └──────┴──────┴──────┼──────┼──────┼──────┼──────┼──────┤  ├──────┼──────┼──────┼──────┼──────┼──────┴──────┴──────┘
  *                      │      │CapsLk│      │SpcRpt│ Ent  │  │ Ent  │SpcRpt│      │CapsWd│      │
@@ -77,8 +77,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
           TH(KC_P), TH(KC_Y), TH(KC_U), TH(KC_I), TH(KC_O), TH(KC_TAB),
       TH(KC_ESC), MT(MOD_LALT, KC_A), MT(MOD_LSFT, KC_S), MT(MOD_LCTL, KC_D), MT(MOD_LGUI, KC_F), TH(KC_G),
           TH(KC_SCLN), MT(MOD_RGUI, KC_H), MT(MOD_RCTL, KC_J), MT(MOD_RSFT, KC_K), MT(MOD_RALT, KC_L), TH(KC_ENT),
-      TH(KC_BSPC), TH(KC_Z), TH(KC_X), TH(KC_C), TH(KC_V), TH(KC_B), TH(KC_MENU), KC_NO,
-          KC_NO, TH(KC_MENU), TH(KC_SLSH), TH(KC_N), TH(KC_M), TH(KC_COMM), TH(KC_DOT), TH(KC_DEL),
+      TH(KC_BSPC), TH(KC_Z), TH(KC_X), TH(KC_C), TH(KC_V), TH(KC_B), TH(KC_APP), KC_NO,
+          KC_NO, TH(KC_APP), TH(KC_SLSH), TH(KC_N), TH(KC_M), TH(KC_COMM), TH(KC_DOT), TH(KC_DEL),
       // Thumb Row
       LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), LT(LAYER_NAV, KC_ENT),
           TH(KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
@@ -97,7 +97,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │ Esc  │ a A  │ s S  │ d D  │ f F  │ g G  │                              │ ; :  │ h H  │ j J  │ k K  │ l L  │ Ent  │
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┼──────┬──────┐  ┌──────┬──────┼──────┼──────┼──────┼──────┼──────┼──────┤
- * │ Bspc │ z Z  │ x X  │ c C  │ v V  │ b B  │ Menu │      │  │      │ Menu │ ' "  │ n N  │ m M  │ , <  │ . >  │ Del  │
+ * │ Bspc │ z Z  │ x X  │ c C  │ v V  │ b B  │ App  │      │  │      │ App  │ ' "  │ n N  │ m M  │ , <  │ . >  │ Del  │
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
  * └──────┴──────┴──────┼──────┼──────┼──────┼──────┼──────┤  ├──────┼──────┼──────┼──────┼──────┼──────┴──────┴──────┘
  *                      │      │CapsLk│      │SpcRpt│ Ent  │  │ Ent  │SpcRpt│      │CapsWd│      │
@@ -108,7 +108,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       KC_F9  , KC_F7  , KC_F5  , KC_F3  , KC_F1  , KC_F11 ,                                           KC_F12 , KC_F2  , KC_F4  , KC_F6  , KC_F8  , KC_F10 ,
       KC_TAB , KC_Q   , KC_W   , KC_E   , KC_R   , KC_T   ,                                           KC_P   , KC_Y   , KC_U   , KC_I   , KC_O   , KC_TAB ,
       KC_ESC , KC_A   , KC_S   , KC_D   , KC_F   , KC_G   ,                                           KC_SCLN, KC_H   , KC_J   , KC_K   , KC_L   , KC_ENT ,
-      KC_BSPC, KC_Z   , KC_X   , KC_C   , KC_V   , KC_B   , TH(KC_MENU), KC_NO,   KC_NO, TH(KC_MENU), KC_QUOT, KC_N   , KC_M   , KC_COMM, KC_DOT , KC_DEL ,
+      KC_BSPC, KC_Z   , KC_X   , KC_C   , KC_V   , KC_B   , TH(KC_APP), KC_NO,   KC_NO, TH(KC_APP), KC_QUOT, KC_N   , KC_M   , KC_COMM, KC_DOT , KC_DEL ,
       // Thumb Row
       LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), LT(LAYER_NAV, KC_ENT),
           TH(KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
