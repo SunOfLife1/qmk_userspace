@@ -100,51 +100,123 @@ const key_override_t ko_generated_29 = ko_make_with_layers(
     MOD_MASK_SHIFT, TH(KC_SLASH), KC_BACKSLASH, (1 << LAYER_NRTS) | (1 << LAYER_QWERTY_HRM)
 );
 const key_override_t ko_generated_30 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_7, KC_LEFT_ANGLE_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_1, KC_F1, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_31 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_7), KC_LEFT_ANGLE_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_1), KC_F1, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_32 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_5, KC_RIGHT_ANGLE_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_2, KC_F2, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_33 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_5), KC_RIGHT_ANGLE_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_2), KC_F2, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_34 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_3, KC_LEFT_PAREN, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_3, KC_F3, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_35 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_3), KC_LEFT_PAREN, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_3), KC_F3, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_36 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_1, KC_RIGHT_PAREN, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_4, KC_F4, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_37 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_1), KC_RIGHT_PAREN, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_4), KC_F4, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_38 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_0, KC_LEFT_CURLY_BRACE, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_5, KC_F5, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_39 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_0), KC_LEFT_CURLY_BRACE, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_5), KC_F5, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_40 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_2, KC_RIGHT_CURLY_BRACE, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_6, KC_F6, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_41 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_2), KC_RIGHT_CURLY_BRACE, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_6), KC_F6, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_42 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_4, KC_LEFT_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_7, KC_F7, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_43 = ko_make_with_layers(
-    MOD_MASK_SHIFT, TH(KC_4), KC_LEFT_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, TH(KC_7), KC_F7, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_44 = ko_make_with_layers(
-    MOD_MASK_SHIFT, KC_6, KC_RIGHT_BRACKET, (1 << LAYER_NUM)
+    MOD_MASK_GUI, KC_8, KC_F8, (1 << LAYER_QWERTY)
 );
 const key_override_t ko_generated_45 = ko_make_with_layers(
+    MOD_MASK_GUI, TH(KC_8), KC_F8, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_46 = ko_make_with_layers(
+    MOD_MASK_GUI, KC_9, KC_F9, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_47 = ko_make_with_layers(
+    MOD_MASK_GUI, TH(KC_9), KC_F9, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_48 = ko_make_with_layers(
+    MOD_MASK_GUI, KC_0, KC_F10, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_49 = ko_make_with_layers(
+    MOD_MASK_GUI, TH(KC_0), KC_F10, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_50 = ko_make_with_layers(
+    MOD_MASK_GUI, KC_MINS, KC_F11, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_51 = ko_make_with_layers(
+    MOD_MASK_GUI, TH(KC_MINS), KC_F11, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_52 = ko_make_with_layers(
+    MOD_MASK_GUI, KC_EQL, KC_F12, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_53 = ko_make_with_layers(
+    MOD_MASK_GUI, TH(KC_EQL), KC_F12, (1 << LAYER_QWERTY)
+);
+const key_override_t ko_generated_54 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_7, KC_LEFT_ANGLE_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_55 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_7), KC_LEFT_ANGLE_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_56 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_5, KC_RIGHT_ANGLE_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_57 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_5), KC_RIGHT_ANGLE_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_58 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_3, KC_LEFT_PAREN, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_59 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_3), KC_LEFT_PAREN, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_60 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_1, KC_RIGHT_PAREN, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_61 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_1), KC_RIGHT_PAREN, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_62 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_0, KC_LEFT_CURLY_BRACE, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_63 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_0), KC_LEFT_CURLY_BRACE, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_64 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_2, KC_RIGHT_CURLY_BRACE, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_65 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_2), KC_RIGHT_CURLY_BRACE, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_66 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_4, KC_LEFT_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_67 = ko_make_with_layers(
+    MOD_MASK_SHIFT, TH(KC_4), KC_LEFT_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_68 = ko_make_with_layers(
+    MOD_MASK_SHIFT, KC_6, KC_RIGHT_BRACKET, (1 << LAYER_NUM)
+);
+const key_override_t ko_generated_69 = ko_make_with_layers(
     MOD_MASK_SHIFT, TH(KC_6), KC_RIGHT_BRACKET, (1 << LAYER_NUM)
 );
 
@@ -195,6 +267,30 @@ const key_override_t *key_overrides[] = {
     &ko_generated_43,
     &ko_generated_44,
     &ko_generated_45,
+    &ko_generated_46,
+    &ko_generated_47,
+    &ko_generated_48,
+    &ko_generated_49,
+    &ko_generated_50,
+    &ko_generated_51,
+    &ko_generated_52,
+    &ko_generated_53,
+    &ko_generated_54,
+    &ko_generated_55,
+    &ko_generated_56,
+    &ko_generated_57,
+    &ko_generated_58,
+    &ko_generated_59,
+    &ko_generated_60,
+    &ko_generated_61,
+    &ko_generated_62,
+    &ko_generated_63,
+    &ko_generated_64,
+    &ko_generated_65,
+    &ko_generated_66,
+    &ko_generated_67,
+    &ko_generated_68,
+    &ko_generated_69,
 };
 
 #endif
