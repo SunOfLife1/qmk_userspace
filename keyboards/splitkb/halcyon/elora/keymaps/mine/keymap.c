@@ -192,18 +192,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  */
     [LAYER_ADJ] = LAYOUT(
       // Top Row
-      __, __, __, __, __, __,
-        __, __, __, __, __, __,
+      _______, _______, _______, _______, _______, _______,
+        _______, _______, _______, _______, _______, _______,
       // Everything else
-      __, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
-        KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, __,
-      __, KC_NO, DF(LAYER_QWERTY), DF(LAYER_QWERTY_HRM), DF(LAYER_NRTS), KC_NO,
-          RM_TOGG, RM_SATU, RM_HUEU, RM_VALU, RM_NEXT, __,
-      __, __, __, __, __, __, __, __,
-        __, __, __, RM_SATD, RM_HUED, RM_VALD, RM_PREV, __,
+      _______, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
+        KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, _______,
+      _______, KC_NO, DF(LAYER_QWERTY), DF(LAYER_QWERTY_HRM), DF(LAYER_NRTS), KC_NO,
+          RM_TOGG, RM_SATU, RM_HUEU, RM_VALU, RM_NEXT, _______,
+      _______, _______, _______, _______, _______, _______, _______, _______,
+        _______, _______, _______, RM_SATD, RM_HUED, RM_VALD, RM_PREV, _______,
       // Thumb Row
-      __, __, __, __, __,
-        __, __, __, __, __
+      _______, _______, _______, _______, _______,
+        _______, _______, _______, _______, _______
     ),
 
 // /*
