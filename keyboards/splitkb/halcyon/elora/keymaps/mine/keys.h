@@ -8,11 +8,8 @@
  * Aliases
  ******************************************************************************/
 
-#define NRTS     DF(_NRTS_MINE)
-#define QWERTY   DF(_QWERTY)
-
 // tap-hold behavior with nothing on hold
-#define TH(kc)   LT(0, kc)
+#define TH(kc)     LT(0, kc)
 
 // magic key is just implemented with alt repeat
 #define MAGIC QK_ALT_REPEAT_KEY
