@@ -75,8 +75,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       // Everything else
       TH(KC_TAB), TH(KC_Q), TH(KC_W), TH(KC_E), TH(KC_R), TH(KC_T),
           TH(KC_P), TH(KC_Y), TH(KC_U), TH(KC_I), TH(KC_O), TH(KC_TAB),
-      TH(KC_ESC), LGUI_T(KC_A), LALT_T(KC_S), LSFT_T(KC_D), LCTL_T(KC_F), TH(KC_G),
-          TH(KC_SCLN), RGUI_T(KC_H), RCTL_T(KC_J), RSFT_T(KC_K), RALT_T(KC_L), TH(KC_ENT),
+      TH(KC_ESC), MT(MOD_LGUI, KC_A), MT(MOD_LALT, KC_S), MT(MOD_LSFT, KC_D), MT(MOD_LCTL, KC_F), TH(KC_G),
+          TH(KC_SCLN), MT(MOD_RCTL, KC_H), MT(MOD_RSFT, KC_J), MT(MOD_RALT, KC_K), MT(MOD_RGUI, KC_L), TH(KC_ENT),
       TH(KC_BSPC), TH(KC_Z), TH(KC_X), TH(KC_C), TH(KC_V), TH(KC_B), TH(KC_MENU), KC_NO,
           KC_NO, TH(KC_MENU), TH(KC_SLSH), TH(KC_N), TH(KC_M), TH(KC_COMM), TH(KC_DOT), TH(KC_DEL),
       // Thumb Row
