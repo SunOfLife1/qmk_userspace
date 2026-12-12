@@ -174,7 +174,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * Adjust Layer: Default layer settings, RGB
  *
  * ┌──────┬──────┬──────┬──────┬──────┬──────┐                              ┌──────┬──────┬──────┬──────┬──────┬──────┐
- * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
+ * │      │      │      │      │      │      │                              │      │      │      │      │      │Bootld│
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
  * ├──────┼──────┼──────┼──────┼──────┼──────┤                              ├──────┼──────┼──────┼──────┼──────┼──────┤
  * │      │      │      │      │      │      │                              │      │      │      │      │      │      │
@@ -193,7 +193,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [LAYER_ADJ] = LAYOUT(
       // Top Row
       _______, _______, _______, _______, _______, _______,
-        _______, _______, _______, _______, _______, _______,
+        _______, _______, _______, _______, _______, QK_BOOT,
       // Everything else
       _______, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
         KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, _______,
