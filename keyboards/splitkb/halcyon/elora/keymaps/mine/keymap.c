@@ -271,7 +271,7 @@ const uint16_t right_halcyon_buttons[10][5] = {
 // implement magic with alt repeat
 uint16_t get_alt_repeat_key_keycode_user(uint16_t keycode, uint8_t mods) {
     // clang-format off
-    switch (keycode) {
+    switch (get_tap_keycode(keycode)) {
         // Common Strings
         // TEST: do this support shift/capslk/capswd?
         case KC_A: return M_ATION; // also try "and" or SFB "au"
@@ -318,7 +318,7 @@ uint16_t get_alt_repeat_key_keycode_user(uint16_t keycode, uint8_t mods) {
 
 // hardcoded handedness for nrts-mine
 bool is_left_hand(uint16_t keycode) {
-    switch (keycode) {
+    switch (get_tap_keycode(keycode)) {
         case KC_MINS: case KC_1: case KC_2: case KC_3: case KC_4: case KC_5:
         case KC_V: case KC_W: case KC_G: case KC_M: case KC_Q:
         case KC_N: case KC_R: case KC_T: case KC_S: case KC_COMM:
@@ -337,9 +337,9 @@ bool is_left_hand(uint16_t keycode) {
 
 
 bool process_record_user(uint16_t keycode, keyrecord_t* record) {
-    uint16_t prevkeycode = get_last_keycode();
+    uint16_t prevkeycode = get_tap_keycode(get_last_keycode());
 
-    switch (keycode) {
+    switch (get_tap_keycode(keycode)) {
         // magic
         case M_ATION: SEND_STRING(/*a*/"tion"); break;
         case M_AND: SEND_STRING(/*a*/"nd"); break;
@@ -349,7 +349,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t* record) {
 
         // chiral space/repeat (hardcoded for now, only works with nrts-mine)
         case M_SPT_L:
-            switch (prevkeycode) {
+            switch (get_tap_keycode(prevkeycode)) {
                 case KC_A: case KC_B: case KC_C: case KC_D: case KC_E: case KC_F:
                 case KC_G: case KC_H: case KC_I: case KC_J: case KC_K: case KC_L:
                 case KC_M: case KC_N: case KC_O: case KC_P: case KC_Q: case KC_R:
@@ -366,7 +366,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t* record) {
             }
             return false;
         case M_SPT_R:
-            switch (prevkeycode) {
+            switch (get_tap_keycode(prevkeycode)) {
                 case KC_A: case KC_B: case KC_C: case KC_D: case KC_E: case KC_F:
                 case KC_G: case KC_H: case KC_I: case KC_J: case KC_K: case KC_L:
                 case KC_M: case KC_N: case KC_O: case KC_P: case KC_Q: case KC_R:
