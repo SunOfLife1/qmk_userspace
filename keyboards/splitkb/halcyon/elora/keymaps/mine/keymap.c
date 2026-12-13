@@ -29,7 +29,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
  * └──────┴──────┴──────┼──────┼──────┼──────┼──────┼──────┤  ├──────┼──────┼──────┼──────┼──────┼──────┴──────┴──────┘
  *                      │      │CapsLk│Magic │SpcRpt│ Ent  │  │ Ent  │SpcRpt│Magic │CapsWd│      │
- *                      │Adjust│ LCtl │ Num  │ LSft │ Nav  │  │      │ RSft │ Num  │ RAlt │      │
+ *                      │Adjust│ LCtl │ Num  │ LSft │      │  │ Nav  │ RSft │ Num  │ RAlt │      │
  *                      └──────┴──────┴──────┴──────┴──────┘  └──────┴──────┴──────┴──────┴──────┘
  */
     [LAYER_NRTS] = LAYOUT(
@@ -44,8 +44,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       TH(KC_BSPC), TH(KC_P), TH(KC_L), TH(KC_D), TH(KC_C), TH(KC_SLSH), TH(KC_APP), KC_NO,
           KC_NO, TH(KC_APP), TH(KC_QUOT), TH(KC_U), TH(KC_O), TH(KC_Y), TH(KC_B), TH(KC_DEL),
       // Thumb Row
-      LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), LT(LAYER_NAV, KC_ENT),
-          TH(KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
+      LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), TH(KC_ENT),
+          LT(LAYER_NAV, KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
     ),
 
 /*
@@ -65,7 +65,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
  * └──────┴──────┴──────┼──────┼──────┼──────┼──────┼──────┤  ├──────┼──────┼──────┼──────┼──────┼──────┴──────┴──────┘
  *                      │      │CapsLk│      │SpcRpt│ Ent  │  │ Ent  │SpcRpt│      │CapsWd│      │
- *                      │Adjust│ LCtl │ Num  │ LSft │ Nav  │  │      │ RSft │ Num  │ RAlt │      │
+ *                      │Adjust│ LCtl │ Num  │ LSft │      │  │ Nav  │ RSft │ Num  │ RAlt │      │
  *                      └──────┴──────┴──────┴──────┴──────┘  └──────┴──────┴──────┴──────┴──────┘
  */
     [LAYER_QWERTY_HRM] = LAYOUT(
@@ -80,8 +80,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       TH(KC_BSPC), TH(KC_Z), TH(KC_X), TH(KC_C), TH(KC_V), TH(KC_B), TH(KC_APP), KC_NO,
           KC_NO, TH(KC_APP), TH(KC_QUOT), TH(KC_N), TH(KC_M), TH(KC_COMM), TH(KC_DOT), TH(KC_DEL),
       // Thumb Row
-      LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), LT(LAYER_NAV, KC_ENT),
-          TH(KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
+      LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), TH(KC_ENT),
+          LT(LAYER_NAV, KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
     ),
 
 /*
@@ -101,7 +101,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * │      │      │      │      │      │      │      │      │  │      │      │      │      │      │      │      │      │
  * └──────┴──────┴──────┼──────┼──────┼──────┼──────┼──────┤  ├──────┼──────┼──────┼──────┼──────┼──────┴──────┴──────┘
  *                      │      │CapsLk│      │SpcRpt│ Ent  │  │ Ent  │SpcRpt│      │CapsWd│      │
- *                      │Adjust│ LCtl │ Num  │ LSft │ Nav  │  │      │ RSft │ Num  │ RAlt │      │
+ *                      │Adjust│ LCtl │ Num  │ LSft │      │  │ Nav  │ RSft │ Num  │ RAlt │      │
  *                      └──────┴──────┴──────┴──────┴──────┘  └──────┴──────┴──────┴──────┴──────┘
  */
     [LAYER_QWERTY] = LAYOUT(
@@ -110,8 +110,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       KC_ESC , KC_A   , KC_S   , KC_D   , KC_F   , KC_G   ,                                           KC_SCLN, KC_H   , KC_J   , KC_K   , KC_L   , KC_ENT ,
       KC_BSPC, KC_Z   , KC_X   , KC_C   , KC_V   , KC_B   , TH(KC_APP), KC_NO,   KC_NO, TH(KC_APP), KC_QUOT, KC_N   , KC_M   , KC_COMM, KC_DOT , KC_DEL ,
       // Thumb Row
-      LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), LT(LAYER_NAV, KC_ENT),
-          TH(KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
+      LT(LAYER_ADJ, KC_NO), MT(MOD_LCTL, KC_CAPS), LT(LAYER_NUM, MAGIC), MT(MOD_LSFT, M_SPT_L), TH(KC_ENT),
+          LT(LAYER_NAV, KC_ENT), MT(MOD_RSFT, M_SPT_R), LT(LAYER_NUM, MAGIC), MT(MOD_RALT, CW_TOGG), KC_NO
     ),
 
 /*
